@@ -7,7 +7,7 @@
         "The hersir command is hersir.ps1, which pre_install writes beside hersir.exe: Scoop's shim for a window app such as hersir.exe returns at once, without its output, so hersir --version would print nothing.",
         "hersir-tui.exe, Hersir in a terminal, is a console program: its shim on the PATH runs it in the terminal it is typed in."
     ],
-    "version": "0.23.0",
+    "version": "0.24.0",
     "description": "Talk to one Chief that runs a team of AI coding agents through your board",
     "homepage": "https://hersir.dev",
     "license": "Apache-2.0",
@@ -18,8 +18,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yotech-AI/hersir/releases/download/v0.23.0/hersir-0.23.0-windows-x86_64.zip",
-            "hash": "e69898e3668d7e9882b0f00f40ba37d0649684901c579ed6399f024dd662e400"
+            "url": "https://github.com/Yotech-AI/hersir/releases/download/v0.24.0/hersir-0.24.0-windows-x86_64.zip",
+            "hash": "5b5409a0efa633a5106c65c1a9e610141bafcd184d5a6043f341464d59499fd1"
         }
     },
     "extract_dir": "target\\release",
