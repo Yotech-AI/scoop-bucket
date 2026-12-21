@@ -6,7 +6,7 @@
         "No checkver or autoupdate: only that script changes the version, and only after the release's signature checks.",
         "The hersir command is hersir.ps1, which pre_install writes beside hersir.exe: Scoop's shim for a window app such as hersir.exe returns at once, without its output, so hersir --version would print nothing."
     ],
-    "version": "0.30.0",
+    "version": "0.31.0",
     "description": "Talk to one Chief that runs a team of AI coding agents through your board",
     "homepage": "https://hersir.dev",
     "license": "Apache-2.0",
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yotech-AI/hersir/releases/download/v0.30.0/hersir-0.30.0-windows-x86_64.zip",
-            "hash": "f1b6834e7941b1279d453bd011d7f8cd07e8a1448c212a12f144f4f449e69893"
+            "url": "https://github.com/Yotech-AI/hersir/releases/download/v0.31.0/hersir-0.31.0-windows-x86_64.zip",
+            "hash": "8146c88c17ffb1780b60b870d8f3460ac363d7761e35c4ecbe7d5ddb341d1037"
         }
     },
     "extract_dir": "target\\release",
